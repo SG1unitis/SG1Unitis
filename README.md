@@ -18,7 +18,7 @@ Profil junior en cybersécurité, orienté analyse SOC, détection Windows/Activ
 
 Laboratoire Active Directory conçu pour simuler des comportements adverses, collecter la télémétrie Windows avec Sysmon/WEF, centraliser les événements dans Wazuh, créer des règles de détection personnalisées et produire des analyses SOC mappées sur MITRE ATT&CK.
 
-**Compétences démontrées :** Active Directory, Sysmon, WEF, Wazuh, règles de détection, Atomic Red Team, MITRE ATT&CK, rapport d’incident.
+**Technologies et notions travaillées :** Active Directory, Sysmon, WEF, Wazuh, règles de détection, Atomic Red Team, MITRE ATT&CK, rapport d’incident.
 
 Repository : [Lab-AD-SOC](https://github.com/SG1unitis/Lab-AD-SOC)
 
@@ -28,7 +28,7 @@ Repository : [Lab-AD-SOC](https://github.com/SG1unitis/Lab-AD-SOC)
 
 Outil défensif conçu pour analyser des liens suspects dans un contexte phishing. Le projet repose sur un add-in Outlook, un backend Flask et des sources d’enrichissement externes pour aider à qualifier une URL.
 
-**Compétences démontrées :** analyse d’URL, phishing, enrichissement d’indicateurs, API, Flask, outillage défensif.
+**Technologies et notions travaillées :** analyse d’URL, phishing, enrichissement d’indicateurs, API, Flask, outillage défensif.
 
 Repository : [SecuBot](https://github.com/SG1unitis/SecuBot)
 
@@ -38,7 +38,7 @@ Repository : [SecuBot](https://github.com/SG1unitis/SecuBot)
 
 Outil Python en ligne de commande permettant de créer une baseline de hachage et de détecter les fichiers modifiés, ajoutés ou supprimés.
 
-**Compétences démontrées :** Python, intégrité fichier, hachage, CLI, JSON, tests automatisés.
+**Technologies et notions travaillées :** Python, intégrité fichier, hachage, CLI, JSON, tests automatisés.
 
 Repository : [Simple File Integrity Checker](https://github.com/SG1unitis/Simple_File_Integrity_Checker)
 
@@ -48,7 +48,7 @@ Repository : [Simple File Integrity Checker](https://github.com/SG1unitis/Simple
 
 Application Streamlit permettant de simuler une exposition au risque cyber à partir d’une logique Monte-Carlo inspirée de la méthode FAIR.
 
-**Compétences démontrées :** analyse quantitative du risque cyber, simulation Monte-Carlo, Streamlit, visualisation, aide à la décision.
+**Technologies et notions travaillées :** analyse quantitative du risque cyber, simulation Monte-Carlo, Streamlit, visualisation, aide à la décision.
 
 Repository : [Simulation de Monte-Carlo](https://github.com/SG1unitis/Simulation-de-Monte-Carlo)
 
@@ -65,7 +65,7 @@ Priorité actuelle : renforcer le socle Blue Team / Detection Engineering.
 
 ## Stack et outils travaillés
 
-- **SIEM / logs :** Wazuh, Splunk, Sysmon, WEF
+- **SIEM / logs :** Wazuh, Splunk, ELK, Sysmon, WEF
 - **Détection :** Sigma, SPL, MITRE ATT&CK, Atomic Red Team
 - **Windows / AD :** Active Directory, GPO, AppLocker, LAPS
 - **Python :** scripts défensifs, automatisation, analyse d’indicateurs
