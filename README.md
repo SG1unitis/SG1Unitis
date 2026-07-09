@@ -24,6 +24,18 @@ Repository : [Lab-AD-SOC](https://github.com/SG1unitis/Lab-AD-SOC)
 
 ---
 
+### Sigma Detection Rules — Windows / Sysmon / MITRE ATT&CK
+
+Pack de règles Sigma rédigées à partir d’exercices de détection Windows et du CTF SigHunt de TryHackMe.
+
+Le projet vise à démontrer une démarche de Detection Engineering : extraction de comportements suspects, rédaction de règles Sigma propres, distinction entre indicateurs CTF et détections comportementales réutilisables, réduction des faux positifs et mapping MITRE ATT&CK.
+
+**Technologies et notions travaillées** : Sigma, Sysmon, Windows Event Logs, MITRE ATT&CK, LOLBins, persistance, privilege escalation, exfiltration, détection comportementale, documentation des faux positifs.
+
+Repository : [Sigma-Rules](https://github.com/SG1unitis/Sigma-Rules) 
+
+---
+
 ### SecuBot — Add-in Outlook d’analyse d’URL suspectes
 
 Outil défensif conçu pour analyser des liens suspects dans un contexte phishing. Le projet repose sur un add-in Outlook, un backend Flask et des sources d’enrichissement externes pour aider à qualifier une URL.
