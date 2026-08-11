@@ -74,6 +74,7 @@ Priorité actuelle : renforcer le socle Blue Team / Detection Engineering.
 4. Rédiger un guide opérationnel sur Splunk
 5. Développer un mini-SOAR Python d’enrichissement d’alertes
 6. Ajouter un workflow DFIR avec Velociraptor et rapport d’incident
+7. Savoir administrer Splunk
 
 ## Stack et outils travaillés
 
