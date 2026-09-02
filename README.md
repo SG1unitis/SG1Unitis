@@ -14,6 +14,16 @@ Profil junior en cybersécurité, orienté analyse SOC, détection Windows/Activ
 
 ## Projets principaux
 
+---
+
+### Splunk Builder — SIEM / Supervision / Detection Engineering
+
+Laboratoire Splunk conçu pour mettre en place une chaîne complète de collecte, supervision et détection : ingestion de journaux Windows/Sysmon via Universal Forwarder, configuration des flux, création de recherches SPL, normalisation CIM, supervision de la plateforme et diagnostic des incidents de collecte.
+
+Technologies et notions travaillées : Splunk Enterprise, Universal Forwarder, SPL, CIM, tstats, Sysmon, Windows Event Logs, Monitoring Console, btool, MITRE ATT&CK, troubleshooting, MCO, documentation technique.
+
+Repository : [Splunk Builder](https://github.com/SG1unitis/Splunk_Lab)
+
 ### Lab AD/SOC — Détection Windows & MITRE ATT&CK
 
 Laboratoire Active Directory conçu pour simuler des comportements adverses, collecter la télémétrie Windows avec Sysmon/WEF, centraliser les événements dans Wazuh, créer des règles de détection personnalisées et produire des analyses SOC mappées sur MITRE ATT&CK.
