@@ -1,16 +1,51 @@
-# # Thomas Humbert — Analyste cybersécurité | SOC / Blue Team / Detection Engineering
+# # Thomas Humbert 
+### Systèmes d’information | Cybersécurité | Automatisation | Défense
 
-Profil junior en cybersécurité, orienté analyse SOC, détection Windows/Active Directory, réponse à incident et analyse de risque cyber.
+Bienvenue sur mon portfolio GitHub.
 
-## Positionnement
+Je développe ici des projets techniques autour des systèmes d’information, de l’administration Windows/Linux, de la supervision, de la cybersécurité et de l’automatisation.
 
-- Analyse SOC / Blue Team
-- Detection Engineering
-- Sécurité Windows / Active Directory
-- Investigation et réponse à incident
-- Analyse de logs Windows, Sysmon et SIEM
-- Cartographie MITRE ATT&CK
-- Analyse de risque cyber et gouvernance SSI
+Mon objectif est de construire une compréhension concrète et transversale des environnements SI : architecture, exploitation, supervision, sécurité, données et automatisation.
+
+---
+
+## Domaines de travail
+
+### Systèmes & infrastructure
+- Windows Server / Active Directory
+- Linux
+- Virtualisation avec VirtualBox
+- Réseaux TCP/IP, DNS, routage et flux
+- pfSense
+- Administration et diagnostic
+
+### Supervision & observabilité
+- Splunk Enterprise
+- Universal Forwarder
+- Windows Event Logs
+- Sysmon
+- PowerShell
+- Wazuh
+- Tableaux de bord et indicateurs
+- Diagnostic des chaînes de collecte
+
+### Automatisation & développement
+- Python
+- PowerShell
+- API REST
+- Traitement et structuration de données
+- Automatisation de tâches techniques
+
+### Cybersécurité
+- Gestion des vulnérabilités
+- SIEM
+- EDR
+- Sécurité Windows
+- Détection
+- MITRE ATT&CK
+- Gestion et analyse des risques
+
+---
 
 ## Projets principaux
 
@@ -28,9 +63,24 @@ Repository : [Splunk Builder](https://github.com/SG1unitis/Splunk_Lab)
 
 ### Lab AD/SOC — Détection Windows & MITRE ATT&CK
 
-Laboratoire Active Directory conçu pour simuler des comportements adverses, collecter la télémétrie Windows avec Sysmon/WEF, centraliser les événements dans Wazuh, créer des règles de détection personnalisées et produire des analyses SOC mappées sur MITRE ATT&CK.
+Environnement virtualisé permettant de travailler sur l’administration systèmes, les réseaux et la sécurité.
 
-**Technologies et notions travaillées :** Active Directory, Sysmon, WEF, Wazuh, règles de détection, Atomic Red Team, MITRE ATT&CK, rapport d’incident.
+**Architecture :**
+- Windows Server / Active Directory ;
+- Windows 10 ;
+- Linux ;
+- pfSense ;
+- Wazuh ;
+- Sysmon ;
+- réseau interne virtualisé.
+
+**Travaux réalisés :**
+- configuration réseau ;
+- administration Active Directory ;
+- gestion des flux ;
+- collecte et centralisation de télémétrie ;
+- supervision ;
+- diagnostic et résolution d’incidents de configuration.
 
 Repository : [Lab-AD-SOC](https://github.com/SG1unitis/Lab-AD-SOC)
 
@@ -70,31 +120,38 @@ Repository : [Simple File Integrity Checker](https://github.com/SG1unitis/Simple
 
 ### Simulateur FAIR Monte-Carlo — Risque cyber
 
-Application Streamlit permettant de simuler une exposition au risque cyber à partir d’une logique Monte-Carlo inspirée de la méthode FAIR.
+Outil Python développé pour quantifier un risque cyber et mesurer l’impact potentiel de différentes mesures de sécurité.
 
-**Technologies et notions travaillées :** analyse quantitative du risque cyber, simulation Monte-Carlo, Streamlit, visualisation, aide à la décision.
+- modélisation FAIR ;
+- simulation Monte-Carlo ;
+- 100 000 scénarios ;
+- estimation de pertes financières ;
+- comparaison de scénarios d’investissement ;
+- génération d’indicateurs d’aide à la décision.
 
 Repository : [Simulation de Monte-Carlo](https://github.com/SG1unitis/Simulation-de-Monte-Carlo)
 
-## Feuille de route technique
+---
 
-Priorité actuelle : renforcer le socle Blue Team / Detection Engineering.
+# Technologies
 
-1. Finaliser un lab Detection Engineering Windows/AD complet
-2. Construire un pack de règles Sigma + SPL + KQL
-3. Monter un lab d’investigation M365 / Sentinel
-4. Rédiger un guide opérationnel sur Splunk
-5. Développer un mini-SOAR Python d’enrichissement d’alertes
-6. Ajouter un workflow DFIR avec Velociraptor et rapport d’incident
-7. Savoir administrer Splunk
+**Systèmes**
+`Windows Server` `Active Directory` `Linux`
 
-## Stack et outils travaillés
+**Infrastructure & réseau**
+`VirtualBox` `pfSense` `TCP/IP` `DNS`
 
-- **SIEM / logs :** Wazuh, Splunk, ELK, Sysmon, WEF
-- **Détection :** Sigma, SPL, MITRE ATT&CK, Atomic Red Team
-- **Windows / AD :** Active Directory, GPO, AppLocker, LAPS
-- **Python :** scripts défensifs, automatisation, analyse d’indicateurs
-- **Risque cyber :** FAIR, Monte-Carlo, gouvernance SSI
+**Supervision**
+`Splunk` `Wazuh` `Sysmon`
+
+**Automatisation**
+`Python` `PowerShell` `REST API`
+
+**Cybersécurité**
+`SIEM` `EDR` `MITRE ATT&CK` `Sigma`
+
+---
+
 
 ## Liens
 
