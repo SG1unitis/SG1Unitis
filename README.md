@@ -104,7 +104,7 @@ Outil défensif conçu pour analyser des liens suspects dans un contexte phishin
 
 **Technologies et notions travaillées :** analyse d’URL, phishing, enrichissement d’indicateurs, API, Flask, outillage défensif.
 
-Repository : [SecuBot](https://github.com/SG1unitis/SecuBot)
+Repository : [SecuBot](https://github.com/SG1unitis/Secu_Bot)
 
 ---
 
