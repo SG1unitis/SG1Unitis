@@ -57,7 +57,7 @@ Laboratoire Splunk conçu pour mettre en place une chaîne complète de collecte
 
 Technologies et notions travaillées : Splunk Enterprise, Universal Forwarder, SPL, CIM, tstats, Sysmon, Windows Event Logs, Monitoring Console, btool, MITRE ATT&CK, troubleshooting, MCO, documentation technique.
 
-Repository : [Splunk Builder](https://github.com/SG1unitis/Splunk_Lab)
+Repository : [Splunk Builder](https://github.com/SG1unitis/Splunk)
 
 ---
 
