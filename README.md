@@ -82,7 +82,7 @@ Environnement virtualisé permettant de travailler sur l’administration systè
 - supervision ;
 - diagnostic et résolution d’incidents de configuration.
 
-Repository : [Lab-AD-SOC](https://github.com/SG1unitis/Lab-AD-SOC)
+Repository : [Lab-AD-SOC](https://github.com/SG1unitis/Active_Directory-SOC)
 
 ---
 
